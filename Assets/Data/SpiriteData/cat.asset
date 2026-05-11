@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f3019ca1285784488b7017bcb00c6b2, type: 3}
+  m_Name: cat
+  m_EditorClassIdentifier: 
+  creatureName: "\u7D2B\u732B"
+  maxHealth: 20
+  defense: 2
+  speed: 15
+  sprite: {fileID: 21300000, guid: 0127d178fb95d9f4aa1036b167d3ece2, type: 3}
+  modelPrefab: {fileID: 137848, guid: b274f055acd44484e979267107f9a3c4, type: 3}
+  skills:
+  - {fileID: 11400000, guid: 970d1c1b27327d343987eb64fe32091c, type: 2}
+  - {fileID: 11400000, guid: 9d23b1b003881f04684bcb1681e3dbb5, type: 2}
